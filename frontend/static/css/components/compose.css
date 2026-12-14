@@ -46,6 +46,14 @@
 
 }
 
+    .compose-form-actions {
+        position: sticky;
+        bottom: 0;
+        z-index: 10;
+        padding: 15px 0;
+        background-color: var(--block-bg-color);
+    }
+
     .compose-form-title input {
         text-align: center;
         font-size: 150%;
@@ -176,6 +184,12 @@
     --editor-quote-opacity: 1;
 }
 
+    .compose-form-text .editor-toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+
     :is(.compose-form-text, .comment-markdown-editor) .EasyMDEContainer .CodeMirror,
     :is(.compose-form-text, .comment-markdown-editor) textarea {
         font-family: var(--serif-font);
@@ -301,6 +315,11 @@
 @media (max-width: 570px) {
     .compose-form-text {
         --editor-font-size: 15px;
+    }
+
+    .compose-form-actions {
+        position: static;
+        padding: 0;
     }
 
     .compose-form-text .EasyMDEContainer .CodeMirror,
